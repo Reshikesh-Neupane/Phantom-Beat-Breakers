@@ -1,0 +1,712 @@
+{
+  "textures": {
+    "Enemy" : {
+      "file" : "models/Enemy.png"
+    }, "Harmony" : {
+      "file" : "models/Harmony.png"
+    },
+    "BookStill" : {
+    }, "Obstacle" : {
+      "file" : "models/ObstacleSpriteSheet.png",
+      "sprites": {
+        "animation": {
+          "rows": 4,
+          "cols": 6,
+          "size": 24
+        }
+      }
+    }, "steam25" : {
+      "file" : "obstacle-steam/25.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam18" : {
+      "file" : "obstacle-steam/TIER 1 - PINK/18.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam24" : {
+      "file" : "obstacle-steam/TIER 1 - PINK/24.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam26" : {
+      "file" : "obstacle-steam/TIER 1 - PINK/26.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam32" : {
+      "file" : "obstacle-steam/TIER 1 - PINK/32.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam11" : {
+      "file" : "obstacle-steam/TIER 2 - PURPLE/11.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam17" : {
+      "file" : "obstacle-steam/TIER 2 - PURPLE/17.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam19" : {
+      "file" : "obstacle-steam/TIER 2 - PURPLE/19.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam23" : {
+      "file" : "obstacle-steam/TIER 2 - PURPLE/23.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam27" : {
+      "file" : "obstacle-steam/TIER 2 - PURPLE/27.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam31" : {
+      "file" : "obstacle-steam/TIER 2 - PURPLE/31.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam33" : {
+      "file" : "obstacle-steam/TIER 2 - PURPLE/33.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam39" : {
+      "file" : "obstacle-steam/TIER 2 - PURPLE/39.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam04" : {
+      "file" : "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_YELLOW - ACTIVE/04.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam10" : {
+      "file" : "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_YELLOW - ACTIVE/10.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam12" : {
+      "file" : "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_YELLOW - ACTIVE/12.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam16" : {
+      "file" : "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_YELLOW - ACTIVE/16.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam20" : {
+      "file" : "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_YELLOW - ACTIVE/20.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam22" : {
+      "file" : "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_YELLOW - ACTIVE/22.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam28" : {
+      "file" : "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_YELLOW - ACTIVE/28.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam30" : {
+      "file" : "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_YELLOW - ACTIVE/30.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam34" : {
+      "file" : "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_YELLOW - ACTIVE/34.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam38" : {
+      "file" : "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_YELLOW - ACTIVE/38.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam40" : {
+      "file" : "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_YELLOW - ACTIVE/40.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam46" : {
+      "file" : "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_YELLOW - ACTIVE/46.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam03" : {
+      "file" : "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_AQUA - OVERFLOW/03.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam05" : {
+      "file" : "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_AQUA - OVERFLOW/05.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam09" : {
+      "file" : "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_AQUA - OVERFLOW/09.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam13" : {
+      "file" : "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_AQUA - OVERFLOW/13.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam15" : {
+      "file" : "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_AQUA - OVERFLOW/15.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam21" : {
+      "file" : "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_AQUA - OVERFLOW/21.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam29" : {
+      "file" : "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_AQUA - OVERFLOW/29.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam35" : {
+      "file" : "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_AQUA - OVERFLOW/35.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam37" : {
+      "file" : "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_AQUA - OVERFLOW/37.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam41" : {
+      "file" : "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_AQUA - OVERFLOW/41.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam45" : {
+      "file" : "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_AQUA - OVERFLOW/45.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    }, "steam47" : {
+      "file" : "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_AQUA - OVERFLOW/47.png",
+      "sprites": { "animation": { "rows": 6, "cols": 5, "size": 26 } }
+    },
+    "BeeFlight" : {
+      "file" : "models/bee_flight.png",
+      "sprites": {
+        "animation": {
+          "rows": 3,
+          "cols": 3,
+          "size": 9
+        }
+      }
+    }, "BeeDeath" : {
+      "file" : "models/bee_death.png",
+      "sprites": {
+        "animation": {
+          "rows": 3,
+          "cols": 4,
+          "size": 10
+        }
+      }
+    }, "BeeWin" : {
+      "file": "models/bee_win.png",
+      "sprites": {
+        "animation": {
+          "rows": 3,
+          "cols": 4,
+          "size": 10
+        }
+      }
+    },
+    "BookStill" : {
+      "file" : "models/BookStill.png"
+    },
+    "BookChargeOrange" : {
+      "file": "models/BookChargeOrange.png"
+    },
+    "BathhousePillar" : {
+      "file" : "walls/BathhouseEx/BathhousePillar.png"
+    },
+    "BathhousePillarBroke" : {
+      "file" : "walls/BathhouseEx/BathhousePillarBroke.png"
+    },
+    "BathPot" : {
+      "file" : "walls/BathhouseEx/BathPot.png"
+    },
+    "BathPot2" : {
+      "file" : "walls/BathhouseEx/BathPotSprig.png"
+    },
+    "CandleTrio" : {
+      "file" : "walls/BathhouseEx/CandleTrio.png"
+    },
+    "BasketPetals" : {
+      "file" : "walls/BathhouseEx/BasketPetals.png"
+    },
+    "front_1": {
+      "file" : "walls/LightWoodConstructs/front_1.png"
+    },
+    "light_table_front": {
+      "file": "walls/LightWoodConstructs/light_table_front.png"
+    },
+    "light_table_front_teacup": {
+      "file": "walls/LightWoodConstructs/light_table_front_teacup.png"
+    },
+    "light_table_left": {
+      "file": "walls/LightWoodConstructs/light_table_left.png"
+    },
+    "light_table_left_inkpot": {
+      "file": "walls/LightWoodConstructs/light_table_left_inkpot.png"
+    },
+    "light_table_left_teacup": {
+      "file": "walls/LightWoodConstructs/light_table_left_teacup.png"
+    },
+    "light_table_right": {
+      "file": "walls/LightWoodConstructs/light_table_right.png"
+    },
+    "light_table_right_teacup": {
+      "file": "walls/LightWoodConstructs/light_table_right_teacup.png"
+    },
+    "light_table_middle": {
+      "file": "walls/LightWoodConstructs/light_table_middle.png"
+    },
+    "light_table_middle_blue_roses": {
+      "file": "walls/LightWoodConstructs/light_table_middle_blue_roses.png"
+    },
+    "light_table_middle_inkpot": {
+      "file": "walls/LightWoodConstructs/light_table_middle_inkpot.png"
+    },
+    "light_table_top": {
+      "file": "walls/LightWoodConstructs/light_table_top.png"
+    },
+    "light_table_top_sheets": {
+      "file": "walls/LightWoodConstructs/light_table_top_sheets.png"
+    },
+    "bookshelf_side_right": {
+      "file" : "walls/LibraryEx/bookshelf_side_right.png"
+    },
+    "bookshelf_side_left": {
+      "file" : "walls/LibraryEx/bookshelf_side_left.png"
+    },
+    "bookshelf_top_right": {
+      "file" : "walls/LibraryEx/bookshelf_top_right.png"
+    },
+    "bookshelf_top_left": {
+      "file" : "walls/LibraryEx/bookshelf_top_left.png"
+    },
+    "top_base": {
+      "file" : "walls/LibraryEx/top_base.png"
+    },
+    "top_book_1": {
+      "file" : "walls/LibraryEx/top_book_1.png"
+    },
+    "top_book_2": {
+      "file" : "walls/LibraryEx/top_book_2.png"
+    },
+    "top_book_3": {
+      "file" : "walls/LibraryEx/top_book_3.png"
+    },
+    "top_book_4": {
+      "file" : "walls/LibraryEx/top_book_4.png"
+    },
+    "top_globe": {
+      "file" : "walls/LibraryEx/top_globe.png"
+    },
+    "top_sheets_1": {
+      "file" : "walls/LibraryEx/top_sheets_1.png"
+    },
+    "top_sheets_2": {
+      "file" : "walls/LibraryEx/top_sheets_2.png"
+    },
+    "coffee_table_left": {
+      "file" : "walls/DarkWoodConstructs/coffee_table_left.png"
+    },
+    "coffee_table_legs": {
+      "file" : "walls/DarkWoodConstructs/coffee_table_legs.png"
+    },
+    "coffee_table_middle": {
+      "file" : "walls/DarkWoodConstructs/coffee_table_middle.png"
+    },
+    "coffee_table_right": {
+      "file" : "walls/DarkWoodConstructs/coffee_table_right.png"
+    },
+    "coffee_table_top": {
+      "file" : "walls/DarkWoodConstructs/coffee_table_top.png"
+    },
+    "coffee_table_top_teapot": {
+      "file" : "walls/DarkWoodConstructs/coffee_table_top_teapot.png"
+    },
+    "coffee_table_top_pear": {
+      "file" : "walls/DarkWoodConstructs/coffee_table_top_pear.png"
+    },
+    "coffee_table_blue_roses": {
+      "file": "walls/DarkWoodConstructs/coffee_table_blue_roses.png"
+    },
+    "dark_wood_shelves": {
+      "file" : "walls/DarkWoodConstructs/dark_wood_shelves.png"
+    },
+    "dark_wood_shelves_top": {
+      "file" : "walls/DarkWoodConstructs/dark_wood_shelves_top.png"
+    },
+    "olive_couch_left": {
+      "file" : "walls/Upholstery/olive_couch_left.png"
+    },
+    "olive_couch_middle": {
+      "file" : "walls/Upholstery/olive_couch_middle.png"
+    },
+    "olive_couch_right": {
+      "file" : "walls/Upholstery/olive_couch_right.png"
+    },
+    "olive_armchair_right":{
+      "file" : "walls/Upholstery/olive_couch_right.png"
+    },
+    "olive_armchair_left":{
+      "file" : "walls/Upholstery/olive_couch_left.png"
+    },
+    "butter_chaise_left": {
+      "file" : "walls/Upholstery/butter_chaise_left.png"
+    },
+    "butter_chaise_right": {
+      "file" : "walls/Upholstery/butter_chaise_right.png"
+    },
+    "butter_chaise_head_left": {
+      "file" : "walls/Upholstery/butter_chaise_head_left.png"
+    },
+    "butter_chaise_head_right": {
+      "file" : "walls/Upholstery/butter_chaise_head_right.png"
+    },
+    "ottoman": {
+      "file" : "walls/Upholstery/ottoman.png"
+    },
+    "ottoman_cushion": {
+      "file" : "walls/Upholstery/ottoman_cushion.png"
+    },
+    "tofu_stool": {
+      "file" : "walls/Upholstery/tofu_stool.png"
+    },
+    "wall_heater": {
+      "file" : "walls/Misc/wall_heater.png"
+    },
+    "lamp_pink": {
+      "file" : "walls/Misc/lamp_pink.png"
+    },
+    "vase_trumpet_flowers": {
+      "file": "walls/Misc/vase_trumpet_flowers.png"
+    },
+    "HedgeFund" : {
+      "file" : "walls/GreenhouseEx/HedgeFund.png"
+    },
+    "HedgeFund2" : {
+      "file" : "walls/GreenhouseEx/HedgeFund2.png"
+    },
+    "swan_planter_dirt" : {
+      "file" : "walls/GreenhouseEx/swan_planter_dirt.png"
+    },
+    "swan_planter_water" : {
+      "file" : "walls/GreenhouseEx/swan_planter_water.png"
+    },
+    "swan_planter_lune" : {
+      "file" : "walls/GreenhouseEx/swan_planter_lune.png"
+    },
+    "swan_planter_venka" : {
+      "file" : "walls/GreenhouseEx/swan_planter_venka.png"
+    },
+    "swan_planter_catie" : {
+      "file" : "walls/GreenhouseEx/swan_planter_catie.png"
+    },
+    "planter_top_dirt": {
+      "file" : "walls/GreenhouseEx/planter_top_dirt.png"
+    },
+    "planter_top_1": {
+      "file" : "walls/GreenhouseEx/planter_top_1.png"
+    },
+    "planter_top_2": {
+      "file" : "walls/GreenhouseEx/planter_top_2.png"
+    },
+    "shovel": {
+      "file" : "walls/GreenhouseEx/shovel.png"
+    },
+    "watering_can": {
+      "file" : "walls/GreenhouseEx/watering_can.png"
+    },
+    "tp_base_tile" : {
+      "file" : "tiles/tp_base_tile.png"
+    },
+    "WaterPit1" : {
+      "file" : "tiles/WaterPit1.png"
+    },
+    "WaterPit2" : {
+      "file" : "tiles/WaterPit2.png"
+    },
+    "WaterPit3" : {
+      "file" : "tiles/WaterPit3.png"
+    },
+    "WaterPit4" : {
+      "file" : "tiles/WaterPit4.png"
+    },
+    "WaterPit5" : {
+      "file" : "tiles/WaterPit5.png"
+    },
+    "WaterPit6" : {
+      "file" : "tiles/WaterPit6.png"
+    },
+    "WaterPit7" : {
+      "file" : "tiles/WaterPit7.png"
+    },
+    "WaterPit8" : {
+      "file" : "tiles/WaterPit8.png"
+    },
+    "WaterPit9" : {
+      "file" : "tiles/WaterPit9.png"
+    },
+    "MudPit1" : {
+      "file" : "tiles/MudPit1.png"
+    },
+    "MudPit2" : {
+      "file" : "tiles/MudPit2.png"
+    },
+    "MudPit3" : {
+      "file" : "tiles/MudPit3.png"
+    },
+    "MudPit4" : {
+      "file" : "tiles/MudPit4.png"
+    },
+    "MudPit5" : {
+      "file" : "tiles/MudPit5.png"
+    },
+    "MudPit6" : {
+      "file" : "tiles/MudPit6.png"
+    },
+    "tp_health_tile" : {
+      "file" : "tiles/tp_health_tile.png"
+    },
+    "BathHouseTile1" : {
+      "file" : "tiles/BathHouseTile1.jpg"
+    },
+    "BathHouseTile2" : {
+      "file" : "tiles/BathHouseTile2.jpg"
+    },
+    "BathhouseCarpet" : {
+      "file" : "tiles/BathhouseCarpet.jpg"
+    },
+    "tp_key_tile" : {
+      "file" : "tiles/tp_key_tile.png"
+    },
+    "tile" : {
+      "file" : "tiles/tile.png"
+    },
+    "CenterPitMultipleRows":{
+      "file" : "tiles/CenterPitMultipleRows.png"
+    },
+    "CornerPit":{
+      "file" : "tiles/CornerPit.png"
+    },
+    "EdgePitMultipleRows":{
+      "file" : "tiles/EdgePitMultipleRows.png"
+    },
+    "EndPitSingleRow":{
+      "file" : "tiles/EndPitSingleRow.png"
+    },
+    "MiddlePitSingleRow":{
+      "file" : "tiles/MiddlePitSingleRow.png"
+    },
+    "SinglePit":{
+      "file" : "tiles/SinglePit.png"
+    },
+    "horizontal_left_pit": {
+      "file" : "tiles/horizontal_left_pit.png"
+    },
+    "horizontal_middle_pit": {
+      "file" : "tiles/horizontal_middle_pit.png"
+    },
+    "horizontal_right_pit": {
+      "file" : "tiles/horizontal_right_pit.png"
+    },
+    "carpet":{
+      "file" : "tiles/carpet.png"
+    },
+    "woodTone2":{
+      "file" : "tiles/woodTone2.png"
+    },
+    "GreenhouseTile":{
+      "file" : "tiles/GreenhouseTile.jpg"
+    },
+    "GreenhouseTileType2":{
+      "file" : "tiles/GreenhouseTileType2.jpg"
+    },
+    "Key" : {
+      "file" : "models/Key.png"
+    }, "Pit_Tile" : {
+      "file" : "tiles/Pit_Tile.png"
+    }, "libraryTile2" : {
+      "file" : "tiles/libraryTile2.png"
+    }, "LibraryTile3" : {
+      "file" : "tiles/LibraryTile3.jpg"
+    }, "MusicSheet" : {
+      "file" : "models/MusicSheet.png"
+    },
+    "HeaterEngine" : {
+      "file" : "models/HeaterEngine.png"
+    },
+    "WeCanBeBees" : {
+      "file" : "models/WeCanBeBees.png"
+    },
+    "door" : {
+      "file" : "ui/door.png"
+    },
+    "Staccato Metronome Indicator" : {
+      "file" : "ui/blue_book_metronome_indicator.png"
+    },
+    "Legato Metronome Indicator" : {
+      "file" : "ui/orange_book_metronome_indicator.png"
+    },
+    "Bee Metronome Indicator" : {
+      "file" : "ui/bee_metronome_indicator.png"
+    },
+    "Indicator": {
+      "file": "ui/indicator.png"
+    },
+    "Glowing Collectible" : {
+      "file" : "ui/glowing_sheet_music.png"
+    },
+    "Game Over": {
+      "file": "ui/gameover/game_over.png"
+    },
+    "Game Over Background" : {
+      "file" : "ui/gameover/game_over_background.png"
+    },
+    "Game Over Main Menu Button" : {
+      "file" : "ui/gameover/main_menu.png"
+    },
+    "Game Over Restart Button" : {
+      "file" : "ui/gameover/restart.png"
+    },
+    "End Cut Scene 1" : {
+      "file" : "cutscenes/ending/ending_1.png"
+    },
+    "End Cut Scene 2" : {
+      "file" : "cutscenes/ending/ending_2.png"
+    },
+    "End Cut Scene 3" : {
+      "file" : "cutscenes/ending/ending_3.png"
+    },
+    "End Cut Scene 4" : {
+      "file" : "cutscenes/ending/ending_4.png"
+    },
+    "End Cut Scene 5" : {
+      "file" : "cutscenes/ending/ending_5.png"
+    },
+    "End Cut Scene 6" : {
+      "file" : "cutscenes/ending/ending_6.png"
+    },
+    "End Cut Scene 7" : {
+      "file" : "cutscenes/ending/ending_7.png"
+    },
+    "End Cut Scene 8" : {
+      "file" : "cutscenes/ending/ending_8.png"
+    },
+    "End Cut Scene 9" : {
+      "file" : "cutscenes/ending/ending_9.png"
+    },
+    "End Cut Scene 10" : {
+      "file" : "cutscenes/ending/ending_10.png"
+    },
+    "End Cut Scene 11" : {
+      "file" : "cutscenes/ending/ending_11.png"
+    },
+    "End Cut Scene 12" : {
+      "file" : "cutscenes/ending/ending_12.png"
+    },
+    "Library Background Texture 0" : {
+      "file" : "backgrounds/library/library_walls_0.png"
+    },
+    "Library Background Texture 1" : {
+      "file" : "backgrounds/library/library_walls_1.png"
+    },
+    "Library Background Texture 2" : {
+      "file" : "backgrounds/library/library_walls_2.png"
+    },
+    "Library Background Texture 3" : {
+      "file" : "backgrounds/library/library_walls_3.png"
+    },
+    "Library Background Texture 4" : {
+      "file" : "backgrounds/library/library_walls_4.png"
+    },
+    "Library Background Texture 5" : {
+      "file" : "backgrounds/library/library_walls_5.png"
+    },
+    "Library Background Texture 6" : {
+      "file" : "backgrounds/library/library_walls_6.png"
+    },
+    "Library Background Texture 7" : {
+      "file" : "backgrounds/library/library_walls_7.png"
+    },
+    "Greenhouse Background Texture 0" : {
+      "file" : "backgrounds/greenhouse/greenhouse_walls_0.png"
+    },
+    "Greenhouse Background Texture 1" : {
+      "file" : "backgrounds/greenhouse/greenhouse_walls_1.png"
+    },
+    "Greenhouse Background Texture 2" : {
+      "file" : "backgrounds/greenhouse/greenhouse_walls_2.png"
+    },
+    "Greenhouse Background Texture 3" : {
+      "file" : "backgrounds/greenhouse/greenhouse_walls_3.png"
+    },
+    "Greenhouse Background Texture 4" : {
+      "file" : "backgrounds/greenhouse/greenhouse_walls_4.png"
+    },
+    "Greenhouse Background Texture 5" : {
+      "file" : "backgrounds/greenhouse/greenhouse_walls_5.png"
+    },
+    "Greenhouse Background Texture 6" : {
+      "file" : "backgrounds/greenhouse/greenhouse_walls_6.png"
+    },
+    "Greenhouse Background Texture 7" : {
+      "file" : "backgrounds/greenhouse/greenhouse_walls_7.png"
+    },
+    "Bathhouse Background Texture 0" : {
+      "file" : "backgrounds/bathhouse/bathhouse_walls_0.png"
+    },
+    "Bathhouse Background Texture 1" : {
+      "file" : "backgrounds/bathhouse/bathhouse_walls_1.png"
+    },
+    "Bathhouse Background Texture 2" : {
+      "file" : "backgrounds/bathhouse/bathhouse_walls_2.png"
+    },
+    "Bathhouse Background Texture 3" : {
+      "file" : "backgrounds/bathhouse/bathhouse_walls_3.png"
+    },
+    "Bathhouse Background Texture 4" : {
+      "file" : "backgrounds/bathhouse/bathhouse_walls_4.png"
+    },
+    "Bathhouse Background Texture 5" : {
+      "file" : "backgrounds/bathhouse/bathhouse_walls_5.png"
+    },
+    "Bathhouse Background Texture 6" : {
+      "file" : "backgrounds/bathhouse/bathhouse_walls_6.png"
+    },
+    "Bathhouse Background Texture 7" : {
+      "file" : "backgrounds/bathhouse/bathhouse_walls_7.png"
+    },
+    "Theatre Background Texture 0": {
+      "file" : "backgrounds/theatre/theatre_walls_0.png"
+    },
+    "Theatre Background Texture 1": {
+      "file" : "backgrounds/theatre/theatre_walls_2.png"
+    },
+    "Theatre Background Texture 2": {
+      "file" : "backgrounds/theatre/theatre_walls_2.png"
+    },
+    "Theatre Background Texture 3": {
+      "file" : "backgrounds/theatre/theatre_walls_3.png"
+    },
+    "Theatre Background Texture 4": {
+      "file" : "backgrounds/theatre/theatre_walls_4.png"
+    },
+    "Theatre Background Texture 5": {
+      "file" : "backgrounds/theatre/theatre_walls_5.png"
+    },
+    "Theatre Background Texture 6": {
+      "file" : "backgrounds/theatre/theatre_walls_6.png"
+    },
+    "Theatre Background Texture 7": {
+      "file" : "backgrounds/theatre/theatre_walls_7.png"
+    },
+
+    "temp" : "temp.png"
+  },
+  "jsons": {
+    "level 3 room 5" : "jsons/level3room5.json",
+    "level 3" : "jsons/level3.json",
+    "level 3 room 2" : "jsons/level3room2.json",
+    "level 3 room 3" : "jsons/level3room3.json",
+    "level 3 room 4" : "jsons/level3room4.json",
+    "level 3 room 0" : "jsons/level3room0.json",
+    "level 4 room 1" : "jsons/level4room1.json",
+    "level 4 room 2" : "jsons/level4room2.json",
+    "level 4 room 3" : "jsons/level4room3.json",
+    "level 4 room 4" : "jsons/level4room4.json",
+    "level 4 room 5" : "jsons/level4room5.json",
+    "level 5 room 1" : "jsons/level5room1.json",
+    "level 5 room 2" : "jsons/level5room2.json",
+    "level 5 room 3" : "jsons/level5room3.json",
+    "level 5 room 4" : "jsons/level5room4.json",
+    "level 5 room 5" : "jsons/level5room5.json",
+    "level 6" : "jsons/level6.json",
+    "level 6 room 2" : "jsons/level6room2.json",
+    "massive fucking debug room" : "jsons/MassiveFuckingDebugRoom.json",
+
+
+    "tiny fucking debug room" : "jsons/TinyFuckingDebugRoom.json",
+    "massive fucking obstacle test room" : "jsons/MassiveFuckingObstacleTestRoom.json"
+  },
+  "fonts": {
+    "times": {
+      "file": "fonts/times.ttf",
+      "size": 32
+    },
+    "dance": {
+      "file": "fonts/DancingScript-3j68.ttf",
+      "size": 50
+    },
+    "zeyada": {
+      "file" : "fonts/Zeyada-Regular.ttf",
+      "size" : 50
+    }
+  },
+  "background" : "backgrounds/tp_background.png",
+  "soundfx": {
+
+    "Button Click" : "music/sfx.wav",
+    "library_book1" : "cues/Cue_LibraryEnemy.wav",
+    "library_book2" : "cues/PatchingCue.mp3",
+    "library_book3" : "cues/Cue_LibraryEnemyLegato.wav",
+    "library_obstacle" : "cues/Cue_LibraryObstacleTemp.wav",
+    "ski-lodge_book2" : "cues/Cue_Ski-LodgeStaccatoEnemy.wav",
+    "ski-lodge_book3" : "cues/Cue_Ski-LodgeLegatoEnemy.wav",
+    "ski-lodge_obstacle" : "cues/Cue_Ski-LodgeObstacle.wav",
+    "chasing" : "cues/Cue_SwarmingEnemy.wav",
+    "counterattack" : "cues/Cue_Counterattack.wav",
+    "Bathroom_book2" : "cues/Cue_BathroomEnemyStaccato.wav",
+    "Bathroom_book3" : "cues/Cue_BathroomEnemyLegato.wav",
+    "crash": "cues/crash.mp3"
+
+  }
+}

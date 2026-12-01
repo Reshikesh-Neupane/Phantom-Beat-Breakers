@@ -1,0 +1,1299 @@
+{
+    "activeFile": "level4room3.json",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "file.lastUsedOpenFilter": "All Files (*)",
+    "fileStates": {
+        "": {
+            "dynamicWrapping": false,
+            "scaleInDock": 0.25,
+            "scaleInEditor": 0.5
+        },
+        "#Tiles": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "#Walls": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "#enemies": {
+            "dynamicWrapping": true
+        },
+        "#tiles": {
+            "dynamicWrapping": true
+        },
+        "C:/Downloads/obstacles.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 0.6352,
+            "scaleInEditor": 1
+        },
+        "C:/Users/marie/Downloads/obstacles.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Level3.json": {
+            "expandedObjectLayers": [
+                2,
+                7,
+                3,
+                4
+            ],
+            "scale": 0.25,
+            "selectedLayer": 6,
+            "viewCenter": {
+                "x": 2432,
+                "y": 456
+            }
+        },
+        "Level3.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Level3.json#Tiles": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "Level3.json#Walls": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "Level3.json#enemies": {
+            "dynamicWrapping": true,
+            "scaleInDock": 0.33,
+            "scaleInEditor": 1
+        },
+        "Level3.json#obstacles": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Level3room2.json": {
+            "expandedObjectLayers": [
+                2,
+                3
+            ],
+            "scale": 0.33,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 1409.090909090909,
+                "y": 1215.151515151515
+            }
+        },
+        "Level3room2.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "Level3room2.json#Tiles": {
+            "dynamicWrapping": true,
+            "scaleInDock": 0.25
+        },
+        "Level3room2.json#Walls": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "Level3room2.json#enemies": {
+            "dynamicWrapping": false,
+            "scaleInDock": 0.2677
+        },
+        "Level3room2.json#obstacles": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Level3room3.json": {
+            "expandedObjectLayers": [
+                6,
+                2,
+                3,
+                4
+            ],
+            "scale": 0.25,
+            "selectedLayer": 6,
+            "viewCenter": {
+                "x": 1984,
+                "y": 1604
+            }
+        },
+        "Level3room3.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "Level3room3.json#Tiles": {
+            "dynamicWrapping": true,
+            "scaleInDock": 0.5
+        },
+        "Level3room3.json#Walls": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Level3room3.json#enemies": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "Level3room3.json#obstacles": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Level3room4.json": {
+            "expandedObjectLayers": [
+                2,
+                6,
+                3
+            ],
+            "scale": 0.5,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 909,
+                "y": 1571
+            }
+        },
+        "Level3room4.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "Level3room4.json#Tiles": {
+            "scaleInDock": 1
+        },
+        "Level3room4.json#Walls": {
+            "scaleInDock": 1
+        },
+        "Level3room4.json#enemies": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "Level3room4.json#obstacles": {
+            "scaleInDock": 1
+        },
+        "MassiveFuckingDebugRoom.json": {
+            "expandedObjectLayers": [
+                2
+            ],
+            "scale": 0.015625,
+            "selectedLayer": 6,
+            "viewCenter": {
+                "x": 3200,
+                "y": 3200
+            }
+        },
+        "MassiveFuckingDebugRoom.json#Items": {
+            "scaleInDock": 1
+        },
+        "MassiveFuckingDebugRoom.json#Tiles": {
+            "scaleInDock": 1
+        },
+        "MassiveFuckingDebugRoom.json#Walls": {
+            "scaleInDock": 1
+        },
+        "MassiveFuckingDebugRoom.json#enemies": {
+            "dynamicWrapping": false,
+            "scaleInDock": 0.125
+        },
+        "MassiveFuckingDebugRoom.json#obstacles": {
+            "scaleInDock": 1
+        },
+        "MassiveFuckingObstacleTestRoom.json": {
+            "expandedObjectLayers": [
+                6
+            ],
+            "scale": 0.25,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 3200,
+                "y": 3200
+            }
+        },
+        "MassiveFuckingObstacleTestRoom.json#Items": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "MassiveFuckingObstacleTestRoom.json#Tiles": {
+            "scaleInDock": 1
+        },
+        "MassiveFuckingObstacleTestRoom.json#Walls": {
+            "scaleInDock": 1
+        },
+        "MassiveFuckingObstacleTestRoom.json#enemies": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "MassiveFuckingObstacleTestRoom.json#obstacles": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "TinyFuckingDebugRoom.json": {
+            "expandedObjectLayers": [
+                2
+            ],
+            "scale": 0.5,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 384,
+                "y": 320
+            }
+        },
+        "TinyFuckingDebugRoom.json#Items": {
+            "scaleInDock": 1
+        },
+        "TinyFuckingDebugRoom.json#Tiles": {
+            "scaleInDock": 1
+        },
+        "TinyFuckingDebugRoom.json#Walls": {
+            "scaleInDock": 1
+        },
+        "TinyFuckingDebugRoom.json#enemies": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "TinyFuckingDebugRoom.json#obstacles": {
+            "scaleInDock": 1
+        },
+        "level 1.json": {
+            "expandedObjectLayers": [
+                9
+            ],
+            "scale": 0.33,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 2559.090909090909,
+                "y": 1277.2727272727275
+            }
+        },
+        "level 1.json#enemies": {
+            "dynamicWrapping": false,
+            "scaleInDock": 0.3046
+        },
+        "level 1.json#obstacles": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level 1.json#tiles": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level 1.json#walls": {
+            "dynamicWrapping": false,
+            "scaleInDock": 0.3969
+        },
+        "level 2.json": {
+            "scale": 0.21,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1280.9523809523812,
+                "y": 450
+            }
+        },
+        "level 2.json#enemies": {
+            "scaleInDock": 0.4929
+        },
+        "level 2.json#tiles": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level 2.json#walls": {
+            "scaleInDock": 1
+        },
+        "level1room1.json": {
+            "expandedObjectLayers": [
+                6,
+                3,
+                4
+            ],
+            "scale": 0.25,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 1344,
+                "y": 640
+            }
+        },
+        "level1room1.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level1room1.json#Tiles": {
+            "dynamicWrapping": true,
+            "scaleInDock": 0.33
+        },
+        "level1room1.json#Walls": {
+            "dynamicWrapping": true,
+            "scaleInDock": 0.33
+        },
+        "level1room1.json#enemies": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level1room1.json#obstacles": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level1room2.json": {
+            "expandedObjectLayers": [
+                6,
+                2,
+                3,
+                4
+            ],
+            "scale": 0.33,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 1472.727272727273,
+                "y": 512.1212121212121
+            }
+        },
+        "level1room2.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level1room2.json#Tiles": {
+            "scaleInDock": 1
+        },
+        "level1room2.json#Walls": {
+            "scaleInDock": 1
+        },
+        "level1room2.json#enemies": {
+            "dynamicWrapping": false,
+            "scaleInDock": 0.33
+        },
+        "level1room2.json#obstacles": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level1room3.json": {
+            "expandedObjectLayers": [
+                6,
+                2,
+                3,
+                4
+            ],
+            "scale": 0.33,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 1409.090909090909,
+                "y": 833.3333333333334
+            }
+        },
+        "level1room3.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level1room3.json#Tiles": {
+            "scaleInDock": 1
+        },
+        "level1room3.json#Walls": {
+            "scaleInDock": 1
+        },
+        "level1room3.json#enemies": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level1room3.json#obstacles": {
+            "scaleInDock": 1
+        },
+        "level1room4.json": {
+            "expandedObjectLayers": [
+                6,
+                2,
+                3,
+                4
+            ],
+            "scale": 0.33,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 1345.4545454545455,
+                "y": 178.7878787878788
+            }
+        },
+        "level1room4.json#Items": {
+            "scaleInDock": 1
+        },
+        "level1room4.json#Tiles": {
+            "scaleInDock": 1
+        },
+        "level1room4.json#Walls": {
+            "scaleInDock": 1
+        },
+        "level1room4.json#enemies": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level1room4.json#obstacles": {
+            "scaleInDock": 1
+        },
+        "level1room5.json": {
+            "expandedObjectLayers": [
+                2,
+                3,
+                4
+            ],
+            "scale": 0.25,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 1344,
+                "y": 768
+            }
+        },
+        "level1room5.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level1room5.json#Tiles": {
+            "scaleInDock": 1
+        },
+        "level1room5.json#Walls": {
+            "scaleInDock": 1
+        },
+        "level1room5.json#enemies": {
+            "scaleInDock": 1
+        },
+        "level1room5.json#obstacles": {
+            "scaleInDock": 1
+        },
+        "level2room1.json": {
+            "expandedObjectLayers": [
+                6,
+                2,
+                7,
+                3,
+                4
+            ],
+            "scale": 0.25,
+            "selectedLayer": 6,
+            "viewCenter": {
+                "x": 1664,
+                "y": 896
+            }
+        },
+        "level2room1.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level2room1.json#Tiles": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level2room1.json#Walls": {
+            "dynamicWrapping": true,
+            "scaleInDock": 0.125
+        },
+        "level2room1.json#enemies": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level2room1.json#obstacles": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level2room2.json": {
+            "scale": 0.25,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 1792,
+                "y": 512
+            }
+        },
+        "level2room2.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level2room2.json#Tiles": {
+            "scaleInDock": 1
+        },
+        "level2room2.json#Walls": {
+            "scaleInDock": 1
+        },
+        "level2room2.json#enemies": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level2room2.json#obstacles": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level2room3.json": {
+            "expandedObjectLayers": [
+                6,
+                2,
+                7,
+                3,
+                4
+            ],
+            "scale": 0.25,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 1408,
+                "y": 704
+            }
+        },
+        "level2room3.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level2room3.json#Tiles": {
+            "scaleInDock": 1
+        },
+        "level2room3.json#Walls": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level2room3.json#enemies": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level2room3.json#obstacles": {
+            "scaleInDock": 1
+        },
+        "level2room4.json": {
+            "expandedObjectLayers": [
+                6,
+                2,
+                7,
+                3,
+                4
+            ],
+            "scale": 0.25,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 1408,
+                "y": 1088
+            }
+        },
+        "level2room4.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level2room4.json#Tiles": {
+            "scaleInDock": 1
+        },
+        "level2room4.json#Walls": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level2room4.json#enemies": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level2room4.json#obstacles": {
+            "scaleInDock": 1
+        },
+        "level2room5.json": {
+            "expandedObjectLayers": [
+                6,
+                2,
+                3,
+                7
+            ],
+            "scale": 0.33,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 1736.3636363636365,
+                "y": 1750
+            }
+        },
+        "level2room5.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level2room5.json#Tiles": {
+            "scaleInDock": 1
+        },
+        "level2room5.json#Walls": {
+            "scaleInDock": 1
+        },
+        "level2room5.json#enemies": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level2room5.json#obstacles": {
+            "scaleInDock": 1
+        },
+        "level2room6.json": {
+            "expandedObjectLayers": [
+                2,
+                7,
+                4
+            ],
+            "scale": 0.25,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 1408,
+                "y": 704
+            }
+        },
+        "level2room6.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level2room6.json#Tiles": {
+            "scaleInDock": 1
+        },
+        "level2room6.json#Walls": {
+            "scaleInDock": 1
+        },
+        "level2room6.json#enemies": {
+            "scaleInDock": 1
+        },
+        "level2room6.json#obstacles": {
+            "scaleInDock": 1
+        },
+        "level3.json": {
+            "expandedObjectLayers": [
+                6,
+                3,
+                4,
+                2
+            ],
+            "scale": 0.25,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 2434,
+                "y": 1726
+            }
+        },
+        "level3.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level3.json#Tiles": {
+            "scaleInDock": 1
+        },
+        "level3.json#Walls": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level3.json#enemies": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level3.json#obstacles": {
+            "scaleInDock": 1
+        },
+        "level3room0.json": {
+            "expandedObjectLayers": [
+                3,
+                4,
+                2,
+                7
+            ],
+            "scale": 0.25,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 590,
+                "y": 1058
+            }
+        },
+        "level3room0.json#Items": {
+            "scaleInDock": 1
+        },
+        "level3room0.json#Tiles": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level3room0.json#Walls": {
+            "dynamicWrapping": true,
+            "scaleInDock": 0.03125
+        },
+        "level3room0.json#enemies": {
+            "dynamicWrapping": true,
+            "scaleInDock": 0.5
+        },
+        "level3room0.json#obstacles": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level3room2.json": {
+            "expandedObjectLayers": [
+                3,
+                4
+            ],
+            "scale": 0.25,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 926,
+                "y": 2046
+            }
+        },
+        "level3room2.json#Items": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level3room2.json#Tiles": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level3room2.json#Walls": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level3room2.json#enemies": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level3room2.json#obstacles": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level3room3.json": {
+            "expandedObjectLayers": [
+                6,
+                3,
+                4,
+                2
+            ],
+            "scale": 0.0625,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 2216,
+                "y": 1240
+            }
+        },
+        "level3room3.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level3room3.json#Tiles": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level3room3.json#Walls": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level3room3.json#enemies": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level3room3.json#obstacles": {
+            "scaleInDock": 1
+        },
+        "level3room4.json": {
+            "expandedObjectLayers": [
+                6,
+                2,
+                7,
+                3,
+                4
+            ],
+            "scale": 0.125,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 1408,
+                "y": 1024
+            }
+        },
+        "level3room4.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level3room4.json#Tiles": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level3room4.json#Walls": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level3room4.json#enemies": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level3room4.json#obstacles": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level3room5.json": {
+            "expandedObjectLayers": [
+                6,
+                2,
+                7,
+                4
+            ],
+            "scale": 0.25,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 1408,
+                "y": 960
+            }
+        },
+        "level3room5.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level3room5.json#Tiles": {
+            "dynamicWrapping": true,
+            "scaleInDock": 0.0625
+        },
+        "level3room5.json#Walls": {
+            "scaleInDock": 1
+        },
+        "level3room5.json#enemies": {
+            "scaleInDock": 1
+        },
+        "level3room5.json#obstacles": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level4.json": {
+            "expandedObjectLayers": [
+                3
+            ],
+            "scale": 0.33,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 295.4545454545455,
+                "y": 1453.030303030303
+            }
+        },
+        "level4.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level4.json#Tiles": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level4.json#Walls": {
+            "dynamicWrapping": true,
+            "scaleInDock": 0.25,
+            "scaleInEditor": 1
+        },
+        "level4.json#enemies": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level4.json#obstacles": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level4room1.json": {
+            "expandedObjectLayers": [
+                2,
+                7,
+                3,
+                4
+            ],
+            "scale": 0.5,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 1536,
+                "y": 896
+            }
+        },
+        "level4room1.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level4room1.json#Tiles": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "level4room1.json#Walls": {
+            "dynamicWrapping": true,
+            "scaleInDock": 0.125
+        },
+        "level4room1.json#enemies": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level4room1.json#obstacles": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level4room2.json": {
+            "expandedObjectLayers": [
+                2,
+                7,
+                3,
+                4
+            ],
+            "scale": 0.25,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 1664,
+                "y": 640
+            }
+        },
+        "level4room2.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level4room2.json#Tiles": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "level4room2.json#Walls": {
+            "dynamicWrapping": true,
+            "scaleInDock": 0.125
+        },
+        "level4room2.json#enemies": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "level4room2.json#obstacles": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level4room3.json": {
+            "expandedObjectLayers": [
+                6,
+                2,
+                3,
+                4
+            ],
+            "scale": 0.33,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 1884.848484848485,
+                "y": 827.2727272727273
+            }
+        },
+        "level4room3.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level4room3.json#Tiles": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level4room3.json#Walls": {
+            "dynamicWrapping": true,
+            "scaleInDock": 0.125
+        },
+        "level4room3.json#enemies": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level4room3.json#obstacles": {
+            "scaleInDock": 1
+        },
+        "level4room4.json": {
+            "expandedObjectLayers": [
+                6,
+                2,
+                7,
+                3,
+                4
+            ],
+            "scale": 0.25,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 1600,
+                "y": 704
+            }
+        },
+        "level4room4.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level4room4.json#Tiles": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level4room4.json#Walls": {
+            "dynamicWrapping": true,
+            "scaleInDock": 0.5
+        },
+        "level4room4.json#enemies": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level4room4.json#obstacles": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level4room5.json": {
+            "expandedObjectLayers": [
+                3,
+                7,
+                4,
+                2
+            ],
+            "scale": 0.33,
+            "selectedLayer": 6,
+            "viewCenter": {
+                "x": 2300,
+                "y": 1050
+            }
+        },
+        "level4room5.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level4room5.json#Tiles": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level4room5.json#Walls": {
+            "scaleInDock": 1
+        },
+        "level4room5.json#enemies": {
+            "scaleInDock": 1
+        },
+        "level4room5.json#obstacles": {
+            "scaleInDock": 1
+        },
+        "level5room1.json": {
+            "expandedObjectLayers": [
+                3,
+                7,
+                4,
+                2
+            ],
+            "scale": 0.33,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 2081.818181818182,
+                "y": 728.7878787878788
+            }
+        },
+        "level5room1.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level5room1.json#Tiles": {
+            "dynamicWrapping": true,
+            "scaleInDock": 0.33
+        },
+        "level5room1.json#Walls": {
+            "dynamicWrapping": true,
+            "scaleInDock": 0.0625
+        },
+        "level5room1.json#enemies": {
+            "dynamicWrapping": false,
+            "scaleInDock": 0.33
+        },
+        "level5room1.json#obstacles": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level5room2.json": {
+            "expandedObjectLayers": [
+                3,
+                7,
+                4,
+                2
+            ],
+            "scale": 0.25,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 984,
+                "y": 334
+            }
+        },
+        "level5room2.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level5room2.json#Tiles": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level5room2.json#Walls": {
+            "scaleInDock": 0.0625
+        },
+        "level5room2.json#enemies": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level5room2.json#obstacles": {
+            "scaleInDock": 1
+        },
+        "level5room3.json": {
+            "expandedObjectLayers": [
+                3,
+                7,
+                4
+            ],
+            "scale": 0.125,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 1160,
+                "y": 892
+            }
+        },
+        "level5room3.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level5room3.json#Tiles": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level5room3.json#Walls": {
+            "dynamicWrapping": true,
+            "scaleInDock": 0.25
+        },
+        "level5room3.json#enemies": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level5room3.json#obstacles": {
+            "scaleInDock": 1
+        },
+        "level5room4.json": {
+            "expandedObjectLayers": [
+                3,
+                7,
+                4,
+                2
+            ],
+            "scale": 0.25,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 510,
+                "y": 1208
+            }
+        },
+        "level5room4.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level5room4.json#Tiles": {
+            "dynamicWrapping": true,
+            "scaleInDock": 0.125
+        },
+        "level5room4.json#Walls": {
+            "scaleInDock": 1
+        },
+        "level5room4.json#enemies": {
+            "dynamicWrapping": false,
+            "scaleInDock": 0.33
+        },
+        "level5room4.json#obstacles": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level5room5.json": {
+            "expandedObjectLayers": [
+                3,
+                7,
+                4,
+                2
+            ],
+            "scale": 0.25,
+            "selectedLayer": 6,
+            "viewCenter": {
+                "x": 850,
+                "y": 1176
+            }
+        },
+        "level5room5.json#Items": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level5room5.json#Tiles": {
+            "scaleInDock": 1
+        },
+        "level5room5.json#Walls": {
+            "scaleInDock": 1
+        },
+        "level5room5.json#enemies": {
+            "scaleInDock": 1
+        },
+        "level5room5.json#obstacles": {
+            "scaleInDock": 1
+        },
+        "level6.json": {
+            "expandedObjectLayers": [
+                6,
+                3,
+                4,
+                2
+            ],
+            "scale": 0.33,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 854.5454545454546,
+                "y": 357.5757575757576
+            }
+        },
+        "level6.json#Items": {
+            "scaleInDock": 1
+        },
+        "level6.json#Tiles": {
+            "scaleInDock": 1
+        },
+        "level6.json#Walls": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "level6.json#enemies": {
+            "scaleInDock": 0.33
+        },
+        "level6.json#obstacles": {
+            "scaleInDock": 1
+        },
+        "level6room2.json": {
+            "expandedObjectLayers": [
+                4
+            ],
+            "scale": 0.2927517361111111,
+            "selectedLayer": 6,
+            "viewCenter": {
+                "x": 1728.4269829503337,
+                "y": 565.3254262416605
+            }
+        },
+        "level6room2.json#Items": {
+            "scaleInDock": 1
+        },
+        "level6room2.json#Tiles": {
+            "scaleInDock": 1
+        },
+        "level6room2.json#Walls": {
+            "scaleInDock": 1
+        },
+        "level6room2.json#enemies": {
+            "scaleInDock": 1
+        },
+        "level6room2.json#obstacles": {
+            "scaleInDock": 1
+        }
+    },
+    "last.imagePath": "C:/Users/marie/OneDrive/Documents/GitHub/Phantom-Beat-Breakers/assets/walls",
+    "openFiles": [
+        "Level3.json",
+        "Level3room2.json",
+        "Level3room3.json",
+        "MassiveFuckingObstacleTestRoom.json",
+        "level1room1.json",
+        "level4room1.json",
+        "MassiveFuckingDebugRoom.json",
+        "TinyFuckingDebugRoom.json",
+        "level4room2.json",
+        "level1room2.json",
+        "level1room3.json",
+        "level1room4.json",
+        "level1room5.json",
+        "level2room1.json",
+        "level2room2.json",
+        "level2room3.json",
+        "level2room4.json",
+        "level2room6.json",
+        "level3room4.json",
+        "level3room5.json",
+        "level4room3.json",
+        "level4room4.json"
+    ],
+    "project": "templet.tiled-project",
+    "recentFiles": [
+        "Level3.json",
+        "Level3room2.json",
+        "Level3room3.json",
+        "MassiveFuckingObstacleTestRoom.json",
+        "level1room1.json",
+        "level4room1.json",
+        "MassiveFuckingDebugRoom.json",
+        "TinyFuckingDebugRoom.json",
+        "level4room2.json",
+        "level1room2.json",
+        "level1room3.json",
+        "level1room4.json"
+    ]
+}

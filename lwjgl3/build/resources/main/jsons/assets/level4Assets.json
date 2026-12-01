@@ -1,0 +1,510 @@
+{
+  "textures": {
+    "steam25": {
+      "file": "obstacle-steam/25.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam18": {
+      "file": "obstacle-steam/TIER 1 - PINK/18.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam24": {
+      "file": "obstacle-steam/TIER 1 - PINK/24.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam26": {
+      "file": "obstacle-steam/TIER 1 - PINK/26.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam32": {
+      "file": "obstacle-steam/TIER 1 - PINK/32.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam11": {
+      "file": "obstacle-steam/TIER 2 - PURPLE/11.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam17": {
+      "file": "obstacle-steam/TIER 2 - PURPLE/17.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam19": {
+      "file": "obstacle-steam/TIER 2 - PURPLE/19.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam23": {
+      "file": "obstacle-steam/TIER 2 - PURPLE/23.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam27": {
+      "file": "obstacle-steam/TIER 2 - PURPLE/27.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam31": {
+      "file": "obstacle-steam/TIER 2 - PURPLE/31.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam33": {
+      "file": "obstacle-steam/TIER 2 - PURPLE/33.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam39": {
+      "file": "obstacle-steam/TIER 2 - PURPLE/39.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam04": {
+      "file": "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_YELLOW - ACTIVE/04.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam10": {
+      "file": "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_YELLOW - ACTIVE/10.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam12": {
+      "file": "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_YELLOW - ACTIVE/12.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam16": {
+      "file": "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_YELLOW - ACTIVE/16.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam20": {
+      "file": "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_YELLOW - ACTIVE/20.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam22": {
+      "file": "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_YELLOW - ACTIVE/22.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam28": {
+      "file": "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_YELLOW - ACTIVE/28.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam30": {
+      "file": "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_YELLOW - ACTIVE/30.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam34": {
+      "file": "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_YELLOW - ACTIVE/34.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam38": {
+      "file": "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_YELLOW - ACTIVE/38.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam40": {
+      "file": "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_YELLOW - ACTIVE/40.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam46": {
+      "file": "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_YELLOW - ACTIVE/46.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam03": {
+      "file": "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_AQUA - OVERFLOW/03.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam05": {
+      "file": "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_AQUA - OVERFLOW/05.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam09": {
+      "file": "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_AQUA - OVERFLOW/09.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam13": {
+      "file": "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_AQUA - OVERFLOW/13.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam15": {
+      "file": "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_AQUA - OVERFLOW/15.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam21": {
+      "file": "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_AQUA - OVERFLOW/21.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam29": {
+      "file": "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_AQUA - OVERFLOW/29.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam35": {
+      "file": "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_AQUA - OVERFLOW/35.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam37": {
+      "file": "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_AQUA - OVERFLOW/37.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam41": {
+      "file": "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_AQUA - OVERFLOW/41.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam45": {
+      "file": "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_AQUA - OVERFLOW/45.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "steam47": {
+      "file": "obstacle-steam/TIER 3 - YELLOW+AQUA/TIER 3_AQUA - OVERFLOW/47.png",
+      "sprites": {
+        "animation": {
+          "rows": 6,
+          "cols": 5,
+          "size": 26
+        }
+      }
+    },
+    "Obstacle": {
+      "file": "models/ObstacleSpriteSheet.png",
+      "sprites": {
+        "animation": {
+          "rows": 4,
+          "cols": 6,
+          "size": 24
+        }
+      }
+    },
+    "BeeFlight": {
+      "file": "models/bee_flight.png",
+      "sprites": {
+        "animation": {
+          "rows": 3,
+          "cols": 3,
+          "size": 9
+        }
+      }
+    },
+    "BeeDeath": {
+      "file": "models/bee_death.png",
+      "sprites": {
+        "animation": {
+          "rows": 3,
+          "cols": 4,
+          "size": 10
+        }
+      }
+    },
+    "BeeWin": {
+      "file": "models/bee_win.png",
+      "sprites": {
+        "animation": {
+          "rows": 3,
+          "cols": 4,
+          "size": 10
+        }
+      }
+    },
+    "Greenhouse Background Texture 0" : {
+      "file" : "backgrounds/greenhouse/greenhouse_walls_0.png"
+    },
+    "Greenhouse Background Texture 1" : {
+      "file" : "backgrounds/greenhouse/greenhouse_walls_1.png"
+    },
+    "Greenhouse Background Texture 2" : {
+      "file" : "backgrounds/greenhouse/greenhouse_walls_2.png"
+    },
+    "Greenhouse Background Texture 3" : {
+      "file" : "backgrounds/greenhouse/greenhouse_walls_3.png"
+    },
+    "Greenhouse Background Texture 4" : {
+      "file" : "backgrounds/greenhouse/greenhouse_walls_4.png"
+    },
+    "Greenhouse Background Texture 5" : {
+      "file" : "backgrounds/greenhouse/greenhouse_walls_5.png"
+    },
+    "Greenhouse Background Texture 6" : {
+      "file" : "backgrounds/greenhouse/greenhouse_walls_6.png"
+    },
+    "Greenhouse Background Texture 7" : {
+      "file" : "backgrounds/greenhouse/greenhouse_walls_7.png"
+    },
+    "GreenhouseTile":{
+      "file" : "tiles/GreenhouseTile.jpg"
+    },
+    "GreenhouseTileType2":{
+      "file" : "tiles/GreenhouseTileType2.jpg"
+    },
+    "HedgeFund" : {
+      "file" : "walls/GreenhouseEx/HedgeFund.png"
+    },
+    "HedgeFund2" : {
+      "file" : "walls/GreenhouseEx/HedgeFund2.png"
+    },
+    "swan_planter_dirt" : {
+      "file" : "walls/GreenhouseEx/swan_planter_dirt.png"
+    },
+    "swan_planter_water" : {
+      "file" : "walls/GreenhouseEx/swan_planter_water.png"
+    },
+    "swan_planter_lune" : {
+      "file" : "walls/GreenhouseEx/swan_planter_lune.png"
+    },
+    "swan_planter_venka" : {
+      "file" : "walls/GreenhouseEx/swan_planter_venka.png"
+    },
+    "swan_planter_catie" : {
+      "file" : "walls/GreenhouseEx/swan_planter_catie.png"
+    },
+    "planter_top_dirt": {
+      "file" : "walls/GreenhouseEx/planter_top_dirt.png"
+    },
+    "planter_top_1": {
+      "file" : "walls/GreenhouseEx/planter_top_1.png"
+    },
+    "planter_top_2": {
+      "file" : "walls/GreenhouseEx/planter_top_2.png"
+    },
+    "shovel": {
+      "file" : "walls/GreenhouseEx/shovel.png"
+    },
+    "watering_can": {
+      "file" : "walls/GreenhouseEx/watering_can.png"
+    },
+    "MudPit1" : {
+      "file" : "tiles/MudPit1.png"
+    },
+    "MudPit2" : {
+      "file" : "tiles/MudPit2.png"
+    },
+    "MudPit3" : {
+      "file" : "tiles/MudPit3.png"
+    },
+    "MudPit4" : {
+      "file" : "tiles/MudPit4.png"
+    },
+    "MudPit5" : {
+      "file" : "tiles/MudPit5.png"
+    },
+    "MudPit6" : {
+      "file" : "tiles/MudPit6.png"
+    }
+  },
+  "jsons" : {
+    "level 4 room 1": "jsons/level4room1.json",
+    "level 4 room 2": "jsons/level4room2.json",
+    "level 4 room 3": "jsons/level4room3.json",
+    "level 4 room 4": "jsons/level4room4.json",
+    "level 4 room 5": "jsons/level4room5.json"
+  },
+  "soundfx" : {
+    "library_obstacle" : "cues/Cue_LibraryObstacleTemp.wav",
+    "chasing" : "cues/Cue_SwarmingEnemy.wav",
+    "counterattack" : "cues/Cue_Counterattack.wav"
+  }
+}

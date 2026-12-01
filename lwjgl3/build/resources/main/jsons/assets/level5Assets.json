@@ -1,0 +1,144 @@
+{
+  "textures" : {
+  "BeeFlight" : {
+    "file" : "models/bee_flight.png",
+    "sprites": {
+      "animation": {
+        "rows": 3,
+        "cols": 3,
+        "size": 9
+      }
+    }
+  }, "BeeDeath" : {
+  "file" : "models/bee_death.png",
+  "sprites": {
+    "animation": {
+      "rows": 3,
+      "cols": 4,
+      "size": 10
+      }
+    }
+  }, "BeeWin" : {
+  "file": "models/bee_win.png",
+  "sprites": {
+    "animation": {
+      "rows": 3,
+      "cols": 4,
+      "size": 10
+      }
+    }
+  }, "BookEnemySpriteSheet": {
+      "file": "models/BookEnemySpriteSheet.png",
+      "sprites": {
+        "animation": {
+          "rows": 2,
+          "cols": 7,
+          "size": 14
+        }
+      }
+    },
+    "enemyMusicSheets" : {
+      "file" :"models/enemyMusicSheets.png",
+      "sprites": { "animation": { "rows": 3, "cols": 3, "size": 7 } }
+    },
+    "Bathhouse Background Texture 0" : {
+      "file" : "backgrounds/bathhouse/bathhouse_walls_0.png"
+    },
+    "Bathhouse Background Texture 1" : {
+      "file" : "backgrounds/bathhouse/bathhouse_walls_1.png"
+    },
+    "Bathhouse Background Texture 2" : {
+      "file" : "backgrounds/bathhouse/bathhouse_walls_2.png"
+    },
+    "Bathhouse Background Texture 3" : {
+      "file" : "backgrounds/bathhouse/bathhouse_walls_3.png"
+    },
+    "Bathhouse Background Texture 4" : {
+      "file" : "backgrounds/bathhouse/bathhouse_walls_4.png"
+    },
+    "Bathhouse Background Texture 5" : {
+      "file" : "backgrounds/bathhouse/bathhouse_walls_5.png"
+    },
+    "Bathhouse Background Texture 6" : {
+      "file" : "backgrounds/bathhouse/bathhouse_walls_6.png"
+    },
+    "Bathhouse Background Texture 7" : {
+      "file" : "backgrounds/bathhouse/bathhouse_walls_7.png"
+    },
+    "BathhousePillar" : {
+      "file" : "walls/BathhouseEx/BathhousePillar.png"
+    },
+    "BathhousePillarBroke" : {
+      "file" : "walls/BathhouseEx/BathhousePillarBroke.png"
+    },
+    "BathPot" : {
+      "file" : "walls/BathhouseEx/BathPot.png"
+    },
+    "BathPotSprig" : {
+      "file" : "walls/BathhouseEx/BathPotSprig.png"
+    },
+    "swan_planter_water" : {
+      "file" : "walls/GreenhouseEx/swan_planter_water.png"
+    },
+    "planter_top_2": {
+      "file" : "walls/GreenhouseEx/planter_top_2.png"
+    },
+    "HedgeFund" : {
+      "file" : "walls/GreenhouseEx/HedgeFund.png"
+    },
+    "CandleTrio" : {
+      "file" : "walls/BathhouseEx/CandleTrio.png"
+    },
+    "BasketPetals" : {
+      "file" : "walls/BathhouseEx/BasketPetals.png"
+    },
+    "BathHouseTile1" : {
+      "file" : "tiles/BathHouseTile1.jpg"
+    },
+    "BathHouseTile2" : {
+      "file" : "tiles/BathHouseTile2.jpg"
+    },
+    "BathhouseCarpet" : {
+      "file" : "tiles/BathhouseCarpet.jpg"
+    },
+    "WaterPit1" : {
+      "file" : "tiles/WaterPit1.png"
+    },
+    "WaterPit2" : {
+      "file" : "tiles/WaterPit2.png"
+    },
+    "WaterPit3" : {
+      "file" : "tiles/WaterPit3.png"
+    },
+    "WaterPit4" : {
+      "file" : "tiles/WaterPit4.png"
+    },
+    "WaterPit5" : {
+      "file" : "tiles/WaterPit5.png"
+    },
+    "WaterPit6" : {
+      "file" : "tiles/WaterPit6.png"
+    },
+    "WaterPit7" : {
+      "file" : "tiles/WaterPit7.png"
+    },
+    "WaterPit8" : {
+      "file" : "tiles/WaterPit8.png"
+    },
+    "WaterPit9" : {
+      "file" : "tiles/WaterPit9.png"
+    }
+  },
+  "jsons" : {
+    "level 5 room 1" : "jsons/level5room1.json",
+    "level 5 room 2" : "jsons/level5room2.json",
+    "level 5 room 3" : "jsons/level5room3.json",
+    "level 5 room 4" : "jsons/level5room4.json",
+    "level 5 room 5" : "jsons/level5room5.json"
+  }, "soundfx" : {
+  "chasing" : "cues/Cue_SwarmingEnemy.wav",
+  "counterattack" : "cues/Cue_Counterattack.wav",
+  "Bathroom_book2" : "cues/Cue_BathroomEnemyStaccato.wav",
+  "Bathroom_book3" : "cues/Cue_BathroomEnemyLegato.wav"
+}
+}

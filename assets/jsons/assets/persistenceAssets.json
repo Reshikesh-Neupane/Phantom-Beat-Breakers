@@ -1,0 +1,562 @@
+{
+  "textures": {
+    "walkL": {
+      "file": "models/walkLeft.png",
+      "sprites": {
+        "animation": {
+          "rows": 3,
+          "cols": 4,
+          "size": 12
+        }
+      }
+    },
+    "counter": {
+      "file": "models/counter.png",
+      "sprites": {
+        "animation": {
+          "rows": 3,
+          "cols": 4,
+          "size": 12
+        }
+      }
+    },
+    "collect": {
+      "file": "models/harmonyCollect.png",
+      "sprites": {
+        "animation": {
+          "rows": 3,
+          "cols": 4,
+          "size": 12
+        }
+      }
+    },
+    "restNote": {
+      "file": "models/restNoteAnimated.png",
+      "sprites": {
+        "animation": {
+          "rows": 3,
+          "cols": 4,
+          "size": 11
+        }
+      }
+    },
+    "walkU": {
+      "file": "models/walkUp.png",
+      "sprites": {
+        "animation": {
+          "rows": 3,
+          "cols": 4,
+          "size": 12
+        }
+      }
+    },
+    "walkD": {
+      "file": "models/walkDown.png",
+      "sprites": {
+        "animation": {
+          "rows": 3,
+          "cols": 4,
+          "size": 12
+        }
+      }
+    },
+    "walkR": {
+      "file": "models/walkRight.png",
+      "sprites": {
+        "animation": {
+          "rows": 3,
+          "cols": 4,
+          "size": 12
+        }
+      }
+    },
+    "idleLeft": {
+      "file": "models/sideIdle.png",
+      "sprites": {
+        "animation": {
+          "rows": 3,
+          "cols": 3,
+          "size": 8
+        }
+      }
+    },
+    "idleRight": {
+      "file": "models/idleFaceRight.png",
+      "sprites": {
+        "animation": {
+          "rows": 3,
+          "cols": 3,
+          "size": 8
+        }
+      }
+    },
+    "idleUp": {
+      "file": "models/backIdle.png",
+      "sprites": {
+        "animation": {
+          "rows": 3,
+          "cols": 3,
+          "size": 8
+        }
+      }
+    },
+    "idleDown": {
+      "file": "models/frontIdle.png",
+      "sprites": {
+        "animation": {
+          "rows": 3,
+          "cols": 3,
+          "size": 8
+        }
+      }
+    },
+    "stun": {
+      "file": "models/harmonyStun.png",
+      "sprites": {
+        "animation": {
+          "rows": 2,
+          "cols": 2,
+          "size": 4
+        }
+      }
+    },
+    "dashRight": {
+      "file": "models/dashRight.png",
+      "sprites": {
+        "animation": {
+          "rows": 3,
+          "cols": 4,
+          "size": 12
+        }
+      }
+    },
+    "dashLeft": {
+      "file": "models/dashLeft.png",
+      "sprites": {
+        "animation": {
+          "rows": 3,
+          "cols": 4,
+          "size": 12
+        }
+      }
+    },
+    "dashUp": {
+      "file": "models/dashBack.png",
+      "sprites": {
+        "animation": {
+          "rows": 3,
+          "cols": 4,
+          "size": 12
+        }
+      }
+    },
+    "dashDown": {
+      "file": "models/dashFront.png",
+      "sprites": {
+        "animation": {
+          "rows": 3,
+          "cols": 4,
+          "size": 12
+        }
+      }
+    },
+    "musicSheet": {
+      "file": "models/musicSheetAnimated.png",
+      "sprites": {
+        "animation": {
+          "rows": 3,
+          "cols": 4,
+          "size": 11
+        }
+      }
+    },
+    "keySheet": {
+      "file": "models/keyAnimated.png",
+      "sprites": {
+        "animation": {
+          "rows": 3,
+          "cols": 4,
+          "size": 11
+        }
+      }
+    },
+    "doorSheet": {
+      "file": "models/exitTile.png",
+      "sprites": {
+        "animation": {
+          "rows": 2,
+          "cols": 3,
+          "size": 5
+        }
+      }
+    },
+    "Main Menu Background 1": {
+      "file": "backgrounds/home/home-1.png"
+    },
+    "Main Menu Background 2": {
+      "file": "backgrounds/home/home-2.png"
+    },
+    "Main Menu Background 3": {
+      "file": "backgrounds/home/home-3.png"
+    },
+    "Main Menu Background 4": {
+      "file": "backgrounds/home/home-4.png"
+    },
+    "Main Menu Background 5": {
+      "file": "backgrounds/home/home-5.png"
+    },
+    "Main Menu Background 6": {
+      "file": "backgrounds/home/home-6.png"
+    },
+    "Intro Cut Scene 1": {
+      "file": "cutscenes/intro_scene_1.png"
+    },
+    "Intro Cut Scene 2": {
+      "file": "cutscenes/intro_scene_2.png"
+    },
+    "Intro Cut Scene 3": {
+      "file": "cutscenes/intro_scene_3.png"
+    },
+    "Intro Cut Scene 4": {
+      "file": "cutscenes/intro_scene_4.png"
+    },
+    "Intro Cut Scene 5": {
+      "file": "cutscenes/intro_scene_5.png"
+    },
+    "Intro Cut Scene 6": {
+      "file": "cutscenes/intro_scene_6.png"
+    },
+    "Intro Cut Scene 7": {
+      "file": "cutscenes/intro_scene_7.png"
+    },
+    "Intro Cut Scene 8": {
+      "file": "cutscenes/intro_scene_8.png"
+    },
+    "Intro Cut Scene 9": {
+      "file": "cutscenes/intro_scene_9.png"
+    },
+    "Intro Cut Scene 10": {
+      "file": "cutscenes/intro_scene_10.png"
+    },
+    "Intro Cut Scene 11": {
+      "file": "cutscenes/intro_scene_11.png"
+    },
+    "Intro Cut Scene 12": {
+      "file": "cutscenes/intro_scene_12.png"
+    },
+    "Intro Cut Scene 13": {
+      "file": "cutscenes/intro_scene_13.png"
+    },
+    "Intro Cut Scene 14": {
+      "file": "cutscenes/intro_scene_14.png"
+    },
+    "Intro Cut Scene 15": {
+      "file": "cutscenes/intro_scene_15.png"
+    },
+    "Intro Cut Scene 16": {
+      "file": "cutscenes/intro_scene_16.png"
+    },
+    "Intro Cut Scene 17": {
+      "file": "cutscenes/intro_scene_17.png"
+    },
+    "quit": {
+      "file": "ui/menu/quit.png"
+    },
+    "quitGlow": {
+      "file": "ui/menu/glowing_quit.png"
+    },
+    "Menu Background": {
+      "file": "ui/menu/menu_background.png"
+    },
+    "Resume Button": {
+      "file": "ui/menu/resume.png"
+    },
+    "Restart Button": {
+      "file": "ui/menu/restart.png"
+    },
+    "Settings Button": {
+      "file": "ui/menu/settings.png"
+    },
+    "Quit Button": {
+      "file": "ui/menu/quit.png"
+    },
+    "Main Menu Button": {
+      "file": "ui/menu/main.png"
+    },
+    "Glowing Main Menu Button": {
+      "file": "ui/menu/glowing_main.png"
+    },
+    "Glowing Resume Button": {
+      "file": "ui/menu/glowing_resume.png"
+    },
+    "Glowing Restart Button": {
+      "file": "ui/menu/glowing_restart.png"
+    },
+    "Glowing Settings Button": {
+      "file": "ui/menu/glowing_settings.png"
+    },
+    "Glowing Quit Button": {
+      "file": "ui/menu/glowing_quit.png"
+    },
+    "Glowing Collectible": {
+      "file": "ui/glowing_sheet_music.png"
+    },
+    "Level Complete": {
+      "file": "ui/levelcomplete/level_complete.png"
+    },
+    "Rank S+": {
+      "file": "ui/levelcomplete/ranks/rank_S+.png"
+    },
+    "Rank S": {
+      "file": "ui/levelcomplete/ranks/rank_S.png"
+    },
+    "Rank A": {
+      "file": "ui/levelcomplete/ranks/rank_A.png"
+    },
+    "Rank B": {
+      "file": "ui/levelcomplete/ranks/rank_B.png"
+    },
+    "Rank C": {
+      "file": "ui/levelcomplete/ranks/rank_C.png"
+    },
+    "Rank D": {
+      "file": "ui/levelcomplete/ranks/rank_D.png"
+    },
+    "Rank F": {
+      "file": "ui/levelcomplete/ranks/rank_F.png"
+    },
+    "Level Select Button": {
+      "file": "ui/levelcomplete/level_select.png"
+    },
+    "Glowing Level Select Button": {
+      "file": "ui/levelcomplete/glowing_level_select.png"
+    },
+    "Next Level Button": {
+      "file": "ui/levelcomplete/next_level.png"
+    },
+    "Glowing Next Level Button": {
+      "file": "ui/levelcomplete/glowing_next_level.png"
+    },
+    "levelSelect": {
+      "file": "backgrounds/levelSelect.png"
+    },
+    "Level Select Arrow Left": {
+      "file": "ui/level_select/arrow_left.png"
+    },
+    "Level Select Arrow Right": {
+      "file": "ui/level_select/arrow_right.png"
+    },
+    "Level Select Black Back": {
+      "file": "ui/level_select/black_back.png"
+    },
+    "Level Select Glowing Arrow": {
+      "file": "ui/level_select/glowing_arrow.png"
+    },
+    "Level Select Glowing Back": {
+      "file": "ui/level_select/glowing_back.png"
+    },
+    "Level Select White Back": {
+      "file": "ui/level_select/white_back.png"
+    },
+    "Level Select Door 1": {
+      "file": "ui/level_select/first_door.png"
+    },
+    "Level Select Door 2": {
+      "file": "ui/level_select/second_door.png"
+    },
+    "Level Select Door 3": {
+      "file": "ui/level_select/third_door.png"
+    },
+    "Level Select Door 4": {
+      "file": "ui/level_select/fourth_door.png"
+    },
+    "Level Select Door 5": {
+      "file": "ui/level_select/fifth_door.png"
+    },
+    "Level Select Door 6": {
+      "file": "ui/level_select/sixth_door.png"
+    },
+    "Cursor": {
+      "file": "ui/cursor.png"
+    },
+    "Game Title": {
+      "file": "ui/game_title.png"
+    },
+    "Main Menu Start Button": {
+      "file": "ui/start_button.png"
+    },
+    "Main Menu Setting Button": {
+      "file": "ui/setting_button.png"
+    },
+    "Main Menu Quit Button": {
+      "file": "ui/quit_button.png"
+    },
+    "Paper Background": {
+      "file": "backgrounds/paper_background.png"
+    },
+    "Settings Screen Title": {
+      "file": "ui/settings_screen/settings.png"
+    },
+    "Settings Screen Audio Calibrator": {
+      "file": "ui/settings_screen/audio_calibrator.png"
+    },
+    "Settings Screen Edit Button": {
+      "file": "ui/settings_screen/edit_button.png"
+    },
+    "Settings Screen Rectangle Key Bind": {
+      "file": "ui/settings_screen/rectangle_key_bind.png"
+    },
+    "Settings Screen Square Key Bind": {
+      "file": "ui/settings_screen/square_key_bind.png"
+    },
+    "Settings Back Button": {
+      "file": "ui/settings_screen/back_button.png"
+    },
+    "TutorialBar": {
+      "file": "ui/TutorialBar.png"
+    },
+    "Settings Back Glowing Button": {
+      "file": "ui/settings_screen/glowing_back_button.png"
+    },
+    "Settings Screen Music Volume": {
+      "file": "ui/settings_screen/music_volume.png"
+    },
+    "Settings Screen SFX Volume": {
+      "file": "ui/settings_screen/sfx_volume.png"
+    },
+    "Calibrator Title": {
+      "file": "ui/audio_calibrator/title.png"
+    },
+    "Calibrator Space Instruction": {
+      "file": "ui/audio_calibrator/space_instruction.png"
+    },
+    "Calibrator Space Button": {
+      "file": "ui/audio_calibrator/space_button.png"
+    },
+    "Calibrator Get Ready": {
+      "file": "ui/audio_calibrator/get_ready.png"
+    },
+    "Calibrator Tap": {
+      "file": "ui/audio_calibrator/tap.png"
+    },
+    "Calibrator Feedback Alright": {
+      "file": "ui/audio_calibrator/feedback/alright.png"
+    },
+    "Calibrator Feedback Bad": {
+      "file": "ui/audio_calibrator/feedback/bad.png"
+    },
+    "Calibrator Feedback Ew": {
+      "file": "ui/audio_calibrator/feedback/ew.png"
+    },
+    "Calibrator Feedback Good": {
+      "file": "ui/audio_calibrator/feedback/good.png"
+    },
+    "Calibrator Feedback I Guess": {
+      "file": "ui/audio_calibrator/feedback/i_guess.png"
+    },
+    "Calibrator Feedback Meh": {
+      "file": "ui/audio_calibrator/feedback/meh.png"
+    },
+    "Calibrator Feedback Ok": {
+      "file": "ui/audio_calibrator/feedback/ok.png"
+    },
+    "Calibrator Feedback Okay": {
+      "file": "ui/audio_calibrator/feedback/okay.png"
+    },
+    "Calibrator Feedback Perfect": {
+      "file": "ui/audio_calibrator/feedback/perfect.png"
+    },
+    "Calibrator Feedback Say Wallabi": {
+      "file": "ui/audio_calibrator/feedback/say_wallabi.png"
+    },
+    "Calibrator Feedback Way Off": {
+      "file": "ui/audio_calibrator/feedback/way_off.png"
+    },
+    "Calibrator Feedback What": {
+      "file": "ui/audio_calibrator/feedback/what.png"
+    },
+    "Calibrator Results Latency": {
+      "file": "ui/audio_calibrator/calibration_results/latency.png"
+    },
+    "Calibrator Results R Instruction": {
+      "file": "ui/audio_calibrator/calibration_results/r_instruction.png"
+    },
+    "Calibrator Results Good To Go": {
+      "file": "ui/audio_calibrator/calibration_results/good_to_go.png"
+    },
+    "Calibrator Results Standard Deviation": {
+      "file": "ui/audio_calibrator/calibration_results/standard_dev.png"
+    },
+    "early feedback": {
+      "file": "ui/metronome_early_feedback.png"
+    },
+    "late feedback": {
+      "file": "ui/metronome_late_feedback.png"
+    },
+    "perfect feedback": {
+      "file": "ui/metronome_perfect_feedback.png"
+    },
+    "Metronome Center": {
+      "file": "ui/metronome_center.png"
+    },
+    "Metronome Beat": {
+      "file": "ui/beat_indicator.png"
+    },
+    "Indicator": {
+      "file": "ui/indicator.png"
+    },
+    "Staccato Metronome Indicator": {
+      "file": "ui/blue_book_metronome_indicator.png"
+    },
+    "Legato Metronome Indicator": {
+      "file": "ui/orange_book_metronome_indicator.png"
+    },
+    "Bee Metronome Indicator": {
+      "file": "ui/bee_metronome_indicator.png"
+    },
+    "Player HP": {
+      "file": "ui/heart.png"
+    },
+    "Player Half HP": {
+      "file": "ui/half_heart.png"
+    },
+    "Enemy HP": {
+      "file": "ui/enemy-heart.png"
+    },
+    "Metronome Background": {
+      "file": "ui/metronome_background.png"
+    },
+    "Metronome Border": {
+      "file": "ui/metronome_border.png"
+    },
+    "Game Over": {
+      "file": "ui/gameover/game_over.png"
+    },
+    "Game Over Background": {
+      "file": "ui/gameover/game_over_background.png"
+    },
+    "Game Over Main Menu Button": {
+      "file": "ui/gameover/main_menu.png"
+    },
+    "Game Over Restart Button": {
+      "file": "ui/gameover/restart.png"
+    }, "temp" : "temp.png"
+  },
+  "soundfx": {
+    "Button Click": "music/sfx.wav"
+  },
+  "fonts": {
+    "times": {
+      "file": "fonts/times.ttf",
+      "size": 32
+    },
+    "dance": {
+      "file": "fonts/DancingScript-3j68.ttf",
+      "size": 50
+    },
+    "zeyada": {
+      "file": "fonts/Zeyada-Regular.ttf",
+      "size": 50
+    }
+  }
+}

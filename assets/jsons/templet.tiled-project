@@ -1,0 +1,513 @@
+{
+    "automappingRulesFile": "",
+    "commands": [
+    ],
+    "compatibilityVersion": 1100,
+    "extensionsPath": "extensions",
+    "folders": [
+        "."
+    ],
+    "properties": [
+    ],
+    "propertyTypes": [
+        {
+            "color": "#ffa0a0a4",
+            "drawFill": true,
+            "id": 9,
+            "members": [
+                {
+                    "name": "EnemyCount",
+                    "type": "int",
+                    "value": 4
+                },
+                {
+                    "name": "HP",
+                    "type": "int",
+                    "value": 1
+                },
+                {
+                    "name": "SoundPattern",
+                    "type": "int",
+                    "value": 0
+                },
+                {
+                    "name": "angle",
+                    "type": "int",
+                    "value": 0
+                },
+                {
+                    "name": "markers",
+                    "type": "list",
+                    "value": [
+                    ]
+                },
+                {
+                    "name": "offset",
+                    "type": "int",
+                    "value": 0
+                }
+            ],
+            "name": "Chasers",
+            "type": "class",
+            "useAs": [
+                "property",
+                "map",
+                "layer",
+                "object",
+                "tile",
+                "tileset",
+                "wangcolor",
+                "wangset",
+                "project"
+            ]
+        },
+        {
+            "color": "#ffa0a0a4",
+            "drawFill": true,
+            "id": 6,
+            "members": [
+                {
+                    "name": "markers",
+                    "type": "list",
+                    "value": [
+                        {
+                            "type": "float",
+                            "value": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "offset",
+                    "type": "float",
+                    "value": 0
+                },
+                {
+                    "name": "range",
+                    "type": "int",
+                    "value": 3
+                }
+            ],
+            "name": "cloudObstacle",
+            "type": "class",
+            "useAs": [
+                "property",
+                "map",
+                "layer",
+                "object",
+                "tile",
+                "tileset",
+                "wangcolor",
+                "wangset",
+                "project"
+            ]
+        },
+        {
+            "color": "#ffa0a0a4",
+            "drawFill": true,
+            "id": 2,
+            "members": [
+                {
+                    "name": "desination",
+                    "type": "string",
+                    "value": ""
+                },
+                {
+                    "name": "desination type",
+                    "type": "string",
+                    "value": ""
+                }
+            ],
+            "name": "exit",
+            "type": "class",
+            "useAs": [
+                "property",
+                "object",
+                "project"
+            ]
+        },
+        {
+            "color": "#ffa0a0a4",
+            "drawFill": true,
+            "id": 11,
+            "members": [
+                {
+                    "name": "rooms",
+                    "type": "list",
+                    "value": [
+                    ]
+                }
+            ],
+            "name": "firstRoom",
+            "type": "class",
+            "useAs": [
+                "property",
+                "map",
+                "project"
+            ]
+        },
+        {
+            "color": "#ffa0a0a4",
+            "drawFill": true,
+            "id": 7,
+            "members": [
+                {
+                    "name": "HarmonyX",
+                    "type": "int",
+                    "value": 0
+                },
+                {
+                    "name": "HarmonyY",
+                    "type": "int",
+                    "value": 0
+                },
+                {
+                    "name": "startingAngle",
+                    "type": "int",
+                    "value": 0
+                }
+            ],
+            "name": "Harmony",
+            "type": "class",
+            "useAs": [
+                "property",
+                "map",
+                "layer",
+                "object",
+                "tile",
+                "tileset",
+                "wangcolor",
+                "wangset",
+                "project"
+            ]
+        },
+        {
+            "color": "#ffa0a0a4",
+            "drawFill": true,
+            "id": 12,
+            "members": [
+                {
+                    "name": "sheetType",
+                    "type": "string",
+                    "value": "0"
+                }
+            ],
+            "name": "Item",
+            "type": "class",
+            "useAs": [
+                "property",
+                "map",
+                "layer",
+                "object",
+                "tile",
+                "tileset",
+                "wangcolor",
+                "wangset",
+                "project"
+            ]
+        },
+        {
+            "color": "#ffa0a0a4",
+            "drawFill": true,
+            "id": 10,
+            "members": [
+                {
+                    "name": "CollectibleDropped",
+                    "type": "bool",
+                    "value": false
+                },
+                {
+                    "name": "HP",
+                    "type": "int",
+                    "value": 0
+                },
+                {
+                    "name": "angle",
+                    "type": "int",
+                    "value": 0
+                },
+                {
+                    "name": "comboType",
+                    "type": "int",
+                    "value": 0
+                },
+                {
+                    "name": "markers",
+                    "type": "list",
+                    "value": [
+                        {
+                            "type": "float",
+                            "value": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "offset",
+                    "type": "int",
+                    "value": 0
+                },
+                {
+                    "name": "respawn",
+                    "type": "int",
+                    "value": 0
+                }
+            ],
+            "name": "legato",
+            "type": "class",
+            "useAs": [
+                "property",
+                "map",
+                "layer",
+                "object",
+                "tile",
+                "tileset",
+                "wangcolor",
+                "wangset",
+                "project"
+            ]
+        },
+        {
+            "color": "#ffa0a0a4",
+            "drawFill": true,
+            "id": 5,
+            "members": [
+                {
+                    "name": "angle",
+                    "type": "int",
+                    "value": 0
+                },
+                {
+                    "name": "markers",
+                    "type": "list",
+                    "value": [
+                        {
+                            "type": "float",
+                            "value": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "offset",
+                    "type": "float",
+                    "value": 0
+                },
+                {
+                    "name": "range",
+                    "type": "int",
+                    "value": 3
+                }
+            ],
+            "name": "lineObstacle",
+            "type": "class",
+            "useAs": [
+                "property",
+                "map",
+                "layer",
+                "object",
+                "tile",
+                "tileset",
+                "wangcolor",
+                "wangset",
+                "project"
+            ]
+        },
+        {
+            "color": "#ffa0a0a4",
+            "drawFill": true,
+            "id": 4,
+            "members": [
+                {
+                    "name": "HP",
+                    "type": "int",
+                    "value": 1
+                },
+                {
+                    "name": "angle",
+                    "type": "float",
+                    "value": 0
+                },
+                {
+                    "name": "offset",
+                    "type": "float",
+                    "value": 0
+                },
+                {
+                    "name": "sidelength",
+                    "type": "int",
+                    "value": 0
+                }
+            ],
+            "name": "pathedEnemy",
+            "type": "class",
+            "useAs": [
+                "property",
+                "map",
+                "layer",
+                "object",
+                "tile",
+                "tileset",
+                "wangcolor",
+                "wangset",
+                "project"
+            ]
+        },
+        {
+            "color": "#ffa0a0a4",
+            "drawFill": true,
+            "id": 13,
+            "members": [
+                {
+                    "name": "firstBeatInSong",
+                    "type": "int",
+                    "value": 0
+                }
+            ],
+            "name": "room",
+            "type": "class",
+            "useAs": [
+                "property",
+                "map",
+                "layer",
+                "object",
+                "tile",
+                "tileset",
+                "wangcolor",
+                "wangset",
+                "project"
+            ]
+        },
+        {
+            "color": "#ffa0a0a4",
+            "drawFill": true,
+            "id": 8,
+            "members": [
+                {
+                    "name": "CollectibleDropped",
+                    "type": "bool",
+                    "value": false
+                },
+                {
+                    "name": "HP",
+                    "type": "int",
+                    "value": 1
+                },
+                {
+                    "name": "RespawnRate",
+                    "type": "float",
+                    "value": 0
+                },
+                {
+                    "name": "angle",
+                    "type": "int",
+                    "value": 0
+                },
+                {
+                    "name": "comboType",
+                    "type": "int",
+                    "value": 0
+                },
+                {
+                    "name": "markers",
+                    "type": "list",
+                    "value": [
+                        {
+                            "type": "float",
+                            "value": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "offset",
+                    "type": "int",
+                    "value": 0
+                },
+                {
+                    "name": "respawn",
+                    "type": "bool",
+                    "value": true
+                }
+            ],
+            "name": "stacatto",
+            "type": "class",
+            "useAs": [
+                "property",
+                "map",
+                "layer",
+                "object",
+                "tile",
+                "tileset",
+                "wangcolor",
+                "wangset",
+                "project"
+            ]
+        },
+        {
+            "color": "#ffa0a0a4",
+            "drawFill": true,
+            "id": 1,
+            "members": [
+                {
+                    "name": "HP",
+                    "type": "int",
+                    "value": 1
+                },
+                {
+                    "name": "angle",
+                    "type": "string",
+                    "value": ""
+                },
+                {
+                    "name": "constant",
+                    "type": "string",
+                    "value": ""
+                },
+                {
+                    "name": "frequency",
+                    "type": "string",
+                    "value": ""
+                },
+                {
+                    "name": "offset",
+                    "type": "string",
+                    "value": ""
+                }
+            ],
+            "name": "straight",
+            "type": "class",
+            "useAs": [
+                "property",
+                "object",
+                "project"
+            ]
+        },
+        {
+            "color": "#ffa0a0a4",
+            "drawFill": true,
+            "id": 3,
+            "members": [
+                {
+                    "name": "height",
+                    "type": "string",
+                    "value": "1"
+                },
+                {
+                    "name": "width",
+                    "type": "string",
+                    "value": "1"
+                }
+            ],
+            "name": "wall",
+            "type": "class",
+            "useAs": [
+                "property",
+                "map",
+                "layer",
+                "object",
+                "tile",
+                "tileset",
+                "wangcolor",
+                "wangset",
+                "project"
+            ]
+        }
+    ]
+}
